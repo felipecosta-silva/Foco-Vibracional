@@ -254,7 +254,7 @@ function initSimbolosPage() {
   const MANDALAS_DICT = {
     flor: {
       title: "Flor da Vida (Geometria Cósmica Primordial)",
-      caption: "<strong>Flor da Vida:</strong> Geometria sagrada universal dos 19 círculos entrelaçados. Harmoniza a estrutura celular e dissolve pensamentos dispersos.",
+      caption: "<strong>Flor da Vida:</strong> Geometria sagrada universal dos 19 círculos entrelaçados. Ajuda a recolher os pensamentos dispersos.",
       svg: `
         <defs>
           <radialGradient id="gradFlor" cx="50%" cy="50%" r="50%">

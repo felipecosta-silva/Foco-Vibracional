@@ -6415,3 +6415,15 @@ main:focus { outline: none; }
 }
 .vc-gotas{ filter: drop-shadow(1px 1px .8px rgba(60,40,20,.45)); }
 .vc-reflexo{ fill: var(--cera-brilho); opacity: .85; }
+
+/* ---------- Spec 019: Forma e vela, qual a intenção (simbolos.html#forma-e-vela) ---------- */
+.fe-sub{ margin: 22px 0 10px; font-size: 1.05rem; color: var(--accent); }
+.fe-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 900px){ .fe-grid{ grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px){ .fe-grid{ grid-template-columns: 1fr; } }
+.fe-item{ background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius2); padding: 14px; }
+.fe-item h4{ margin: 0 0 6px; font-size: .98rem; color: var(--text); }
+.fe-item p{ margin: 0; }
+.fe-svg{ display: block; width: 84px; height: 84px; margin: 0 auto 10px; overflow: visible; }
+.fe-traco{ fill: none; stroke: var(--text); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: .72; }
+.fe-vela{ fill: var(--accent); filter: drop-shadow(0 0 3px var(--accent)); }
