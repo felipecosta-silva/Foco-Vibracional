@@ -6427,3 +6427,9 @@ main:focus { outline: none; }
 .fe-svg{ display: block; width: 84px; height: 84px; margin: 0 auto 10px; overflow: visible; }
 .fe-traco{ fill: none; stroke: var(--text); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: .72; }
 .fe-vela{ fill: var(--accent); filter: drop-shadow(0 0 3px var(--accent)); }
+
+/* ---------- Spec 020: Mantra do dia (carta + lua) ---------- */
+.mantra-dia__texto{ margin: 6px 0 12px; padding: 14px 18px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 var(--radius2) var(--radius2) 0; font-family: var(--font-display); font-size: 1.2rem; line-height: 1.55; color: var(--text); }
+.mantra-dia__como{ margin: 0 0 12px; font-size: .92rem; color: var(--muted); }
+.mantra-dia .card__header{ flex-wrap: wrap; gap: 8px; }
+.mantra-dia .card__header .badge{ white-space: normal; max-width: 100%; }

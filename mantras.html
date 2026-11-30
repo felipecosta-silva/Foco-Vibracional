@@ -82,6 +82,25 @@
       </div>
     </section>
 
+    <!-- Mantra do dia: tema da carta do dia + fase da lua (spec 020) -->
+    <section class="card section-gap mantra-dia" id="mantra-do-dia" aria-labelledby="mantraDiaTitle">
+      <div class="card__header">
+        <div>
+          <span class="eyebrow">Para recitar</span>
+          <h2 class="card__title" id="mantraDiaTitle">Mantra do dia</h2>
+        </div>
+        <span class="badge" id="mantraDiaTag">—</span>
+      </div>
+      <blockquote class="mantra-dia__texto" id="mantraDia">Carregando…</blockquote>
+      <p class="muted small" id="mantraDiaPorque"></p>
+      <p class="mantra-dia__como"><strong>Como recitar:</strong> <span id="mantraDiaComo"></span></p>
+      <div class="row wrap-row u-gap-10">
+        <button class="btn btn--ghost" data-copy="#mantraDia" type="button">Copiar</button>
+        <button class="btn btn--ghost" data-speak="#mantraDia" type="button">Ouvir</button>
+        <button class="btn btn--ghost" id="favMantraDiaBtn" type="button">Salvar nos favoritos</button>
+      </div>
+    </section>
+
     <article class="card section-gap" id="tecnicas">
       <div class="card__header">
         <h2 class="card__title">Técnicas durante o trabalho</h2>
@@ -803,6 +822,7 @@
   <script src="./data/mantras.js"></script>
   <script src="./data/tarot.js"></script>
   <script src="./data/afirmacoes.js"></script>
+  <script src="./data/mantras-dia.js"></script>
   <script src="./script/nucleo.js"></script>
   <script src="./script/lua.js"></script>
   <script src="./script/praticas.js"></script>

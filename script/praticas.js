@@ -144,6 +144,38 @@ function mostrarAfirmacao({ texto, tema, carta }, doDia = false) {
   if (favBtn) favBtn.onclick = () => addFavorite(texto);
 }
 
+/* Mantra do dia (spec 020): tema da carta do dia + tom da fase da lua */
+function mantraDoDia(date = new Date()) {
+  const M = window.FV_DATA?.mantrasDia;
+  const af = afirmacaoDoDia(date);
+  if (!M || !af || typeof getLiveMoonData !== "function") return null;
+  const lua = getLiveMoonData(date);
+  const fase = M.fases[lua.key];
+  const texto = M.temas[af.tema.k]?.[lua.key];
+  return texto && fase ? { texto, tema: af.tema, carta: af.carta, fase, lua } : null;
+}
+
+function renderMantraDoDia() {
+  const md = mantraDoDia();
+  const el = $("#mantraDia");
+  if (el && md) {
+    el.textContent = `“${md.texto}”`;
+    const tag = $("#mantraDiaTag");
+    if (tag) tag.textContent = `${md.tema.icone} ${md.tema.titulo} · ${md.fase.icone} ${md.fase.titulo}`;
+    const porque = $("#mantraDiaPorque");
+    if (porque) {
+      const carta = md.carta ? `Tema da carta do dia, <a href="tarot.html#${encodeURIComponent(md.carta.id)}">${escapeHtml(md.carta.nome)}</a>` : `Tema: ${escapeHtml(md.tema.titulo)}`;
+      porque.innerHTML = `${carta}, no tom da ${escapeHtml(md.fase.titulo.toLowerCase())}, ${escapeHtml(md.fase.sentido)}.${md.tema.nota ? ` ${escapeHtml(md.tema.nota)}` : ""}`;
+    }
+    const como = $("#mantraDiaComo");
+    if (como) como.textContent = md.fase.como;
+    const fav = $("#favMantraDiaBtn");
+    if (fav) fav.onclick = () => addFavorite(md.texto);
+  }
+  const link = $("#mantraDiaLink");
+  if (link && md) link.innerHTML = `${md.fase.icone} <a href="mantras.html#mantra-do-dia">Mantra do dia para a ${escapeHtml(md.fase.titulo.toLowerCase())}</a>, no mesmo tema.`;
+}
+
 /* Aba Afirmações (mantras.html): todos os temas, com Copiar e Ouvir */
 function renderAfirmacoesPorTema() {
   const wrap = $("#afirmacoesTemas");

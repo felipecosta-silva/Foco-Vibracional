@@ -774,6 +774,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   renderFavorites();
   renderAllMantras("");
   renderAfirmacoesPorTema();
+  renderMantraDoDia();
   wireSearch();
 
   // Módulos com novos seletores

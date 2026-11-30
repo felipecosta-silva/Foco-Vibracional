@@ -1,6 +1,6 @@
 /* Service Worker — Foco Vibracional
    Funciona offline (na mata ou na estrada). Ao publicar mudanças, aumente CACHE_VERSION. */
-const CACHE_VERSION = "fv-v60";
+const CACHE_VERSION = "fv-v61";
 const PRECACHE = [
   "./",
   "banhos.html",
@@ -39,6 +39,7 @@ const PRECACHE = [
   "data/lua-praticas.js",
   "data/portal.js",
   "data/afirmacoes.js",
+  "data/mantras-dia.js",
   "data/creditos-fotos.js",
   "data/defumacoes.js",
   "data/ervas.js",
